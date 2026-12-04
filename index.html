@@ -17,11 +17,11 @@
     .links { display:flex; gap:28px; font-family:Arial,sans-serif; font-size:13px; }
     .links a { color:var(--muted); transition:.2s; }
     .links a:hover { color:var(--ink); }
-    .hero { min-height:540px; display:grid; grid-template-columns:1.35fr .65fr; align-items:center; }
+    .hero { min-height:540px; display:grid; grid-template-columns:1.35fr .65fr; align-items:center; gap:40px; }
     .eyebrow { color:var(--accent); font-family:Arial,sans-serif; font-size:12px; letter-spacing:.16em; text-transform:uppercase; }
     h1 { max-width:760px; margin:22px 0 28px; font-size:clamp(48px,7vw,82px); line-height:.98; letter-spacing:-.055em; font-weight:normal; }
     .intro { max-width:700px; color:var(--muted); font-size:20px; line-height:1.65; }
-    .monogram { justify-self:end; width:210px; aspect-ratio:1; border:1px solid var(--line); border-radius:50%; display:grid; place-items:center; color:var(--accent); font-size:72px; letter-spacing:-.08em; }
+    .portrait { justify-self:end; width:min(100%,300px); aspect-ratio:1; object-fit:cover; object-position:center 36%; border-radius:50%; border:1px solid var(--line); }
     section { border-top:1px solid var(--line); padding:92px 0; }
     .section-grid { display:grid; grid-template-columns:220px 1fr; gap:60px; }
     h2 { margin:0; font-size:14px; font-family:Arial,sans-serif; text-transform:uppercase; letter-spacing:.14em; }
@@ -35,7 +35,8 @@
     @media (max-width:760px) {
       .shell { width:min(100% - 36px,1120px); }
       nav { height:76px; }.links { gap:16px; }
-      .hero { min-height:500px; grid-template-columns:1fr; }.monogram { display:none; }
+      .hero { min-height:500px; grid-template-columns:1fr; gap:24px; padding:56px 0; }
+      .portrait { justify-self:start; grid-row:1; width:150px; }
       h1 { font-size:52px; }.intro { font-size:18px; }
       section { padding:64px 0; }.section-grid { grid-template-columns:1fr; gap:30px; }
       .item { grid-template-columns:1fr 20px; }.bio { font-size:21px; }
@@ -57,7 +58,7 @@
           <h1>Ideas for a more resilient economy.</h1>
           <p class="intro">Finance and policy researcher, author, and columnist exploring cost accounting, regulatory governance, climate finance, and digital payment economics.</p>
         </div>
-        <div class="monogram" aria-hidden="true">AJ</div>
+        <img class="portrait" src="Alvin-jose.jpg" alt="Portrait of Alvin Jose" />
       </header>
 
       <section id="work">
@@ -92,7 +93,7 @@
 
       <footer id="contact">
         <span>© 2026 Alvin Jose</span>
-        <a href="https://www.researchgate.net/profile/Alvin-Jose-3" target="_blank" rel="noopener">ResearchGate · </a>
+        <a href="https://www.researchgate.net/profile/Alvin-Jose-3" target="_blank" rel="noopener">ResearchGate</a>
         <a href="https://taxguru.in/author/getalvinjose/" target="_blank" rel="noopener">TaxGuru</a>
       </footer>
     </main>
